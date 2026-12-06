@@ -1,10 +1,11 @@
-# Project Brief --- Supermarket Loyalty Point & Purchase System
+# Project Brief --- LoyaltyMart
 
 ## Overview
 
-A three-member, SQL-only DBMS project that manages supermarket
-customers, products, sales, purchase history, loyalty points, rewards,
-and point redemption.
+**LoyaltyMart** is a three-member, SQL-only DBMS project (Supermarket
+Loyalty Point & Purchase System) that manages supermarket customers,
+products, sales, purchase history, loyalty points, rewards, and point
+redemption.
 
 ## Problem
 

@@ -1,16 +1,17 @@
-# Supermarket Loyalty Point & Purchase System
+# LoyaltyMart
 
 ## 1. Project Overview
 
+**Project name:** LoyaltyMart\
 **Project type:** Database Management System (DBMS) mini-project\
 **Implementation approach:** SQL only --- no frontend, backend
 application, website, mobile app, or external API\
 **Suggested DBMS:** MySQL 8.0+
 
-The **Supermarket Loyalty Point & Purchase System** is a relational
-database designed to manage supermarket customers, products, sales,
-customer purchase history, loyalty points earned and redeemed, and
-reward transactions.
+**LoyaltyMart** (Supermarket Loyalty Point & Purchase System) is a
+relational database designed to manage supermarket customers, products,
+sales, customer purchase history, loyalty points earned and redeemed,
+and reward transactions.
 
 The database records customer purchases, maintains product stock,
 calculates loyalty points from eligible purchases, and records
@@ -298,7 +299,7 @@ maintain the final test/results section.
 ## 8. Suggested Repository Structure
 
 ``` text
-supermarket-loyalty-system/
+loyaltyMart/
 │
 ├── README.md
 ├── antigravity.md

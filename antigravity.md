@@ -19,7 +19,7 @@ must work.
 
 ## Project identity
 
-**Supermarket Loyalty Point & Purchase System**
+**LoyaltyMart** (Supermarket Loyalty Point & Purchase System)
 
 This is a DBMS academic project for a three-member team. It manages
 customers, products, sales, purchase history, loyalty points
