@@ -82,6 +82,7 @@ BEGIN
     DECLARE EXIT HANDLER FOR 1062
     BEGIN
         ROLLBACK;
+        SET p_points_awarded = NULL;
         SIGNAL SQLSTATE '45000'
             SET MESSAGE_TEXT = 'Loyalty points have already been awarded for this sale';
     END;
@@ -89,6 +90,7 @@ BEGIN
     DECLARE EXIT HANDLER FOR SQLEXCEPTION
     BEGIN
         ROLLBACK;
+        SET p_points_awarded = NULL;
         RESIGNAL;
     END;
 
@@ -168,16 +170,10 @@ BEGIN
 
     DECLARE CONTINUE HANDLER FOR NOT FOUND BEGIN END;
 
-    DECLARE EXIT HANDLER FOR 1062
-    BEGIN
-        ROLLBACK;
-        SIGNAL SQLSTATE '45000'
-            SET MESSAGE_TEXT = 'Loyalty points have already been awarded for this sale';
-    END;
-
     DECLARE EXIT HANDLER FOR SQLEXCEPTION
     BEGIN
         ROLLBACK;
+        SET p_redemption_id = NULL;
         RESIGNAL;
     END;
 
